@@ -1,0 +1,102 @@
+ 
+          
+        body{
+
+            background-color: rgb(154, 204, 255);
+        }
+
+        h1{
+            
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-top: 70px;
+        }
+
+        h2{
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-top: 50px;
+        }
+
+        #taskList{
+            
+            display:flex;
+            flex-direction: column;
+            justify-self: center;
+            background-color: rgb(251, 251, 251);
+            font-size:20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-top:25px;
+            width:1000px;
+            padding:50px;
+            border-radius: 60px;
+
+            button{
+
+                margin-left:50px;
+                width:100px;
+                height:40px;
+                border-color: rgb(255, 255, 255);
+                border-radius:20px;
+                background-color: rgb(154, 204, 255);
+
+            }
+           
+            }
+
+        #taskForm{
+
+            display:flex;
+            align-items: center;
+            margin-top:100px;
+            justify-content: center;
+            
+            label{
+
+                font-size:20px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+
+            select{
+
+                margin-right:20px;
+                height: 30px;
+                width:80px;
+                border-radius: 5px;
+                font-size: 16px;
+                margin-left:10px;
+            }
+
+            input[type=text]{
+
+                border-radius: 10px;
+                margin-right:20px;
+                margin-left:10px;
+                height:25px;
+                font-size:14px;
+                border-color: rgb(255, 255, 255);
+            }
+
+            input[type=checkbox]{
+
+                width: 50px;
+            }
+
+            button{
+
+                border-radius:20px;
+                margin-top:20px;
+                margin-left:50px;
+                font-size: 18px;
+                width:150px;
+                height:40px;
+                border-color: rgb(255, 255, 255);
+                box-shadow: none;
+                background-color: rgb(254, 255, 255);
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+        }
+
+       
+
+    
